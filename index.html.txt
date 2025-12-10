@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پورتفولیوی شرکت امتداد</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap" rel="stylesheet">
+    <style>
+        /* استایل‌های مینیمال */
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #f4f4f4; /* پس‌زمینه روشن */
+            font-family: Arial, sans-serif;
+        }
+
+        .portfolio-container {
+            position: relative;
+            width: 90%; 
+            max-width: 1000px; /* حداکثر عرض برای دسکتاپ */
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* سایه جذاب‌تر */
+            overflow: hidden; 
+            border-radius: 8px;
+            /* اطمینان از نسبت تصویر مناسب برای یک پورتفولیو بصری */
+            height: 60vh; /* ارتفاع حداقل 60 درصد از ارتفاع صفحه */
+        }
+
+        .main-image {
+            width: 100%;
+            height: 100%; /* تصویر تمام فضای container را پر کند */
+            object-fit: cover; /* تصویر برش خورده و تمام کادر را پر کند */
+            display: block;
+        }
+
+        .overlay-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #ffffff; /* رنگ متن سفید */
+            font-family: 'Roboto', sans-serif; 
+            font-size: 3.5em; /* کمی بزرگتر برای دید بهتر */
+            font-weight: 700; 
+            text-align: center;
+            padding: 15px 30px;
+            background-color: rgba(0, 0, 0, 0.6); /* پس‌زمینه نیمه‌شفاف برای خوانایی بهتر */
+            border-radius: 10px;
+            white-space: nowrap; 
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8); /* سایه متن برای وضوح بیشتر */
+        }
+
+        /* واکنش‌گرا کردن برای موبایل */
+        @media (max-width: 768px) {
+            .portfolio-container {
+                width: 100%;
+                height: 80vh; /* ارتفاع بیشتر در موبایل */
+                border-radius: 0; /* حذف border-radius در نمای موبایل */
+            }
+            .overlay-text {
+                font-size: 2em;
+                padding: 10px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="portfolio-container">
+        <img src="TUMB9348.jpg" alt="تصویر پورتفولیو - شرکت امتداد" class="main-image">
+
+        <div class="overlay-text">
+            شرکت امتداد
+        </div>
+    </div>
+
+</body>
+</html>
